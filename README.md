@@ -2,7 +2,7 @@
 
 A GitHub Actions pipeline that scans Terraform code on every push.
 
-*Flow:* commit -> terraform validate -> Checkov -> Gitleaks -> pass or fail
+*Flow:* commit -> terraform validate -> Checkov -> pass or fail
 
 ## What it shows
 - Checkov flagged an insecure S3 bucket (7 failed checks)
