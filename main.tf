@@ -1,16 +1,16 @@
 terraform {
   required_providers {
     aws = {
-      source = "hashicorp/aws"
+      source  = "hashicorp/aws"
       version = "~> 5.0"
-      }
+    }
   }
 }
 
-provider = "aws" {
+provider "aws" {
   region = "us-east-1"
 }
 
 resource "aws_s3_bucket" "demo" {
-  bucket = "your-unique-demo-bucket-4642
+  bucket = "your-unique-demo-bucket-4121"
 }
