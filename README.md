@@ -8,7 +8,6 @@ A GitHub Actions pipeline that scans Terraform code on every push.
 - Checkov flagged an insecure S3 bucket (7 failed checks)
 - I fixed it: public access block, encryption, versioning
 - I skipped 5 low-risk checks, each with a written reason
-- Gitleaks scans history for leaked secrets
 
 ## Limitations and next steps
 - The pipeline only scans and does not deploy
